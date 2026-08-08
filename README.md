@@ -56,7 +56,10 @@ python3 train.py
 uvicorn api:app --reload
 # Visit http://127.0.0.1:8000/docs
 
+---
 # Or run via Docker
+
+```bash
 cd ..
 docker build -t fraud-detection-api .
 docker run -p 8000:8000 fraud-detection-api
