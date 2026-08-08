@@ -5,3 +5,5 @@ __pycache__/
 models/*.pkl
 mlflow.db
 mlruns/
+drift_report.html
+
