@@ -1,0 +1,15 @@
+venv/
+.venv/
+data/
+.git/
+.github/
+mlflow.db
+mlruns/
+src/mlruns/
+tests/
+evals/results*
+application_drafts/
+HANDOFF*.md
+__pycache__/
+*.pyc
+.env

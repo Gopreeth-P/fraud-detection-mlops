@@ -1,0 +1,12 @@
+# Runtime dependencies for the API (pinned). Python 3.12+.
+fastapi==0.141.1
+uvicorn==0.52.0
+pydantic==2.13.4
+xgboost==3.3.0
+scikit-learn==1.9.0
+scipy==1.18.0
+pandas==2.3.3
+numpy==2.5.1
+psycopg[binary]==3.3.9
+psycopg_pool==3.3.3
+google-genai==3.6.1

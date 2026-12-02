@@ -1,21 +1,22 @@
-# Start from an official, lightweight Python image
-FROM python:3.11-slim
+FROM python:3.12-slim
 
-# Set the working directory inside the container
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+
 WORKDIR /app
 
-# Copy just the requirements file first (explained below)
-COPY requirements.txt .
+COPY requirements-serve.txt .
+RUN pip install --no-cache-dir -r requirements-serve.txt
 
-# Install dependencies inside the container
-RUN pip install --no-cache-dir -r requirements.txt
-
-# Now copy the rest of the project code
 COPY src/ ./src/
-COPY models/ ./models/
+COPY schema.sql .
+COPY models/model.json models/model_meta.json ./models/
 
-# Tell Docker which port the app will run on
+RUN useradd --create-home --uid 10001 app && chown -R app:app /app
+USER app
+
 EXPOSE 8000
 
-# The command that runs when the container starts
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD python -c "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4).status == 200 else 1)"
+
 CMD ["uvicorn", "src.api:app", "--host", "0.0.0.0", "--port", "8000"]
