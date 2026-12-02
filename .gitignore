@@ -1,9 +1,21 @@
+# Python / tooling
 venv/
+.venv/
 *.pyc
 __pycache__/
+.pytest_cache/
 .DS_Store
-models/*.pkl
-mlflow.db
+
+# Secrets (copy .env.example to .env)
+.env
+
+# Data and local run artifacts
+data/*.csv
+*.db
 mlruns/
 drift_report.html
+models/*.pkl
 
+# Personal notes, not part of the project
+HANDOFF*.md
+application_drafts/

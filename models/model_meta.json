@@ -1,0 +1,113 @@
+{
+  "model_version": "v1-5b24b33a",
+  "git_sha": "97dbee0-dirty",
+  "trained_at": "2026-12-02T15:44:14.806695+00:00",
+  "xgboost_version": "3.3.0",
+  "sklearn_version": "1.9.0",
+  "n_jobs": 1,
+  "threshold": 0.0074223908595740795,
+  "fp_cost": 5.0,
+  "feature_names": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "params": {
+    "max_depth": 6,
+    "n_estimators": 400,
+    "learning_rate": 0.1,
+    "eval_metric": "aucpr",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "val_metrics": {
+    "pr_auc": 0.7786892505347164,
+    "roc_auc": 0.9804432758441405,
+    "recall_at_precision_0.90": 0.7192982456140351,
+    "precision_at_threshold": 0.4519230769230769,
+    "recall_at_threshold": 0.8245614035087719,
+    "expected_cost": 4031.8999999999996,
+    "flags_per_10k": 18.327605956471935,
+    "n_frauds": 57,
+    "n_rows": 56745
+  },
+  "test_metrics": {
+    "pr_auc": 0.7036600624516014,
+    "roc_auc": 0.9763456285195417,
+    "recall_at_precision_0.90": 0.6756756756756757,
+    "precision_at_threshold": 0.5315315315315315,
+    "recall_at_threshold": 0.7972972972972973,
+    "expected_cost": 2657.79,
+    "flags_per_10k": 19.560850103972086,
+    "n_frauds": 74,
+    "n_rows": 56746,
+    "pr_auc_ci95": [
+      0.5813578701445977,
+      0.8212315926629389
+    ]
+  },
+  "baseline_test_pr_auc": 0.6960395482538201,
+  "baseline_test_pr_auc_ci95": [
+    0.5859278639422532,
+    0.7945173680840656
+  ],
+  "paired_bootstrap": {
+    "n_resamples": 2000,
+    "n_skipped": 0,
+    "seed": 42,
+    "xgb_ci95": [
+      0.5813578701445977,
+      0.8212315926629389
+    ],
+    "lr_ci95": [
+      0.5859278639422532,
+      0.7945173680840656
+    ],
+    "diff_mean": 0.012972685559886666,
+    "diff_ci95": [
+      -0.07456738025595315,
+      0.09487988768641188
+    ],
+    "frac_diff_gt_0": 0.626
+  },
+  "cost_curve_note": {
+    "min_cost": 4031.8999999999996,
+    "min_cost_threshold": 0.0074223908595740795,
+    "cost_range_over_thresholds_0.003_0.5": [
+      4031.8999999999996,
+      4755.11
+    ],
+    "cost_no_model": 12231.09
+  },
+  "n_train": 170235,
+  "n_val": 56745,
+  "n_test": 56746,
+  "split": "time-ordered 60/20/20, Time dropped, deduped"
+}
