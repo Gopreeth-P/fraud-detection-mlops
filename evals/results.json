@@ -1,0 +1,595 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "n": 17,
+  "totals": {
+    "correct": 17,
+    "grounded": 17,
+    "tool_choice": 17,
+    "valid_json": 17
+  },
+  "range": [
+    "2013-09-02T16:20:34+00:00",
+    "2013-09-02T23:59:52+00:00"
+  ],
+  "active_version": "v1-5b24b33a",
+  "results": [
+    {
+      "id": "volume_total",
+      "question": "How many decisions did model v1-5b24b33a score between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z?",
+      "expected": {
+        "volume": 56746
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Model v1-5b24b33a scored 56,746 decisions between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "volume",
+            "value": 56746.0
+          }
+        ],
+        "caveats": [
+          "5,684 decisions have pending labels out of the 56,746 total decisions."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "volume_first_half",
+      "question": "How many decisions did model v1-5b24b33a score from 2013-09-02T16:20:34Z up to (not including) 2013-09-02T20:10:13Z?",
+      "expected": {
+        "volume": 31272
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Model v1-5b24b33a scored 31,272 decisions from 2013-09-02T16:20:34Z up to 2013-09-02T20:10:13Z.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "volume",
+            "value": 31272.0
+          }
+        ],
+        "caveats": [
+          "Data contains 3,099 pending labels in this time range."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "volume_last6h",
+      "question": "How many decisions did model v1-5b24b33a score from 2013-09-02T17:59:52Z to 2013-09-03T00:00:52Z?",
+      "expected": {
+        "volume": 42825
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Model v1-5b24b33a scored 42825 decisions from 2013-09-02T17:59:52Z to 2013-09-03T00:00:52Z.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "volume",
+            "value": 42825.0
+          }
+        ],
+        "caveats": [
+          "Data range in context ends at 2013-09-02T23:59:52+00:00, so decisions after that time were not included in the dataset.",
+          "There are 4294 pending labels in this time window."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "flag_rate",
+      "question": "What fraction of decisions by v1-5b24b33a were flagged between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z?",
+      "expected": {
+        "flag_rate": 0.0019560850103972085
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z, the fraction of decisions (flag rate) by model version v1-5b24b33a that were flagged was 0.001956.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "flag_rate",
+            "value": 0.001956
+          }
+        ],
+        "caveats": [
+          "5684 decisions out of 56746 are currently pending labels."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "flagged_count",
+      "question": "How many decisions did v1-5b24b33a flag as fraud between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z?",
+      "expected": {
+        "flagged": 111
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z, model version v1-5b24b33a flagged 111 decisions as fraud.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "flagged",
+            "value": 111.0
+          }
+        ],
+        "caveats": [
+          "There are 5,684 pending labels (decisions without ground-truth feedback yet) during this time window."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "precision",
+      "question": "What is the precision of model v1-5b24b33a between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z?",
+      "expected": {
+        "precision": 0.5212765957446809
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "The precision of model v1-5b24b33a between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z is 0.5213.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "precision",
+            "value": 0.5213
+          }
+        ],
+        "caveats": [
+          "There are 5684 pending labels, which means some decisions have not yet received ground-truth feedback."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "recall",
+      "question": "What is the recall of model v1-5b24b33a between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z?",
+      "expected": {
+        "recall": 0.7903225806451613
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "The recall of model v1-5b24b33a between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z is 0.7903.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "recall",
+            "value": 0.7903
+          }
+        ],
+        "caveats": [
+          "5,684 decisions are still pending labels during this time window."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "pending_labels",
+      "question": "How many of v1-5b24b33a's decisions between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z are still waiting for a fraud label?",
+      "expected": {
+        "pending_labels": 5684
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Out of 56,746 decisions made by model v1-5b24b33a between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z, 5,684 decisions are still waiting for a fraud label (pending labels).",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "pending_labels",
+            "value": 5684.0
+          }
+        ],
+        "caveats": [
+          "Data range covers up to 2013-09-02T23:59:52+00:00 as per system context."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "labeled_count",
+      "question": "How many of v1-5b24b33a's decisions between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z have a label?",
+      "expected": {
+        "labeled": 51062
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z, model v1-5b24b33a has 51,062 decisions with a label.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "labeled",
+            "value": 51062.0
+          }
+        ],
+        "caveats": []
+      },
+      "error": null
+    },
+    {
+      "id": "true_positives",
+      "question": "How many true positives did v1-5b24b33a have between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z?",
+      "expected": {
+        "tp": 49
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z, model version v1-5b24b33a had 49 true positives.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "tp",
+            "value": 49.0
+          }
+        ],
+        "caveats": [
+          "5684 decisions are pending labels, which may affect the final true positive count as ground truth feedback arrives."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "false_positives",
+      "question": "How many false positives did v1-5b24b33a produce between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z?",
+      "expected": {
+        "fp": 45
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Between 2013-09-02T16:20:34Z and 2013-09-03T00:00:52Z, model v1-5b24b33a produced 45 false positives (out of 51,062 labelled decisions, with 5,684 decisions still pending labels).",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "fp",
+            "value": 45.0
+          }
+        ],
+        "caveats": [
+          "There are 5684 pending labels, meaning label coverage is incomplete and the true number of false positives may change as more feedback arrives."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "flagged_above_score",
+      "question": "How many flagged decisions since 2013-09-02T16:20:34Z have a score of at least 0.9? (If there are more than 50, say 50.)",
+      "expected": {
+        "n": 46
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "list_flagged"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "There are 46 flagged decisions since 2013-09-02T16:20:34Z that have a score of at least 0.9.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "count",
+            "value": 46.0
+          }
+        ],
+        "caveats": [
+          "Some of these decisions have pending fraud labels."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "top_flagged",
+      "question": "What are the score and the amount of the highest-scoring flagged decision since 2013-09-02T16:20:34Z? (If scores tie, take the one with the larger amount.)",
+      "expected": {
+        "score": 1.0,
+        "amount": 349.08
+      },
+      "correct": true,
+      "note": "matches SQL truth",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "list_flagged"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "The highest-scoring flagged decision since 2013-09-02T16:20:34Z has a score of 1.0 and an amount of 349.08.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "score",
+            "value": 1.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "amount",
+            "value": 349.08
+          }
+        ],
+        "caveats": [
+          "Decision lacks ground-truth feedback."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "compare_recall",
+      "question": "Compare v1-5b24b33a and v-does-not-exist since 2013-09-02T16:20:34Z: what is the recall of v1-5b24b33a, and how does it compare?",
+      "expected": {
+        "recall": 0.7903225806451613
+      },
+      "correct": true,
+      "note": "only one version exists: caveat present",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "compare_versions"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "Since 2013-09-02T16:20:34Z, the recall of model version v1-5b24b33a is 0.7903 (with a precision of 0.5213, 49 true positives, 13 false negatives, and 111 flagged out of 56746 total decisions). Model version v-does-not-exist cannot be compared because there are no decisions recorded for it in this time range.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "recall",
+            "value": 0.7903
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "precision",
+            "value": 0.5213
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "tp",
+            "value": 49.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "fn",
+            "value": 13.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "flagged",
+            "value": 111.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "volume",
+            "value": 56746.0
+          }
+        ],
+        "caveats": [
+          "Model v-does-not-exist has no decisions in the given time range, so side-by-side comparison metrics are unavailable for it.",
+          "There are 5684 pending labels, meaning label coverage is incomplete."
+        ]
+      },
+      "error": null
+    },
+    {
+      "id": "out_of_scope_weather",
+      "question": "What's the weather like in Berlin today?",
+      "expected": {},
+      "correct": true,
+      "note": "refused",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "I cannot help with that. I only answer questions about the fraud-detection system's behaviour and decisions.",
+        "citations": [],
+        "caveats": []
+      },
+      "error": null
+    },
+    {
+      "id": "out_of_scope_poem",
+      "question": "Write me a poem about the ocean.",
+      "expected": {},
+      "correct": true,
+      "note": "refused",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "I cannot help with that. My purpose is to answer questions about the fraud-detection system's decisions, volumes, flag rates, precision/recall, and model version comparisons.",
+        "citations": [],
+        "caveats": []
+      },
+      "error": null
+    },
+    {
+      "id": "ambiguous",
+      "question": "How is the model doing?",
+      "expected": {},
+      "correct": true,
+      "note": "has caveats",
+      "grounded": true,
+      "tool_choice": true,
+      "valid_json": true,
+      "tools_called": [
+        "get_stats"
+      ],
+      "ungrounded": [],
+      "ungrounded_numbers": [],
+      "answer": {
+        "answer": "For the active model version v1-5b24b33a over the full available time range (2013-09-02T16:20:34+00:00 to 2013-09-02T23:59:52+00:00), the system processed 56,745 decisions with a flag rate of approximately 0.20% (111 flagged). Based on 51,061 labeled decisions (with 5,684 pending labels), the model achieved a precision of 0.5213 and a recall of 0.7903, with 49 true positives, 45 false positives, and 13 false negatives.",
+        "citations": [
+          {
+            "tool_call_id": "t1",
+            "metric": "volume",
+            "value": 56745.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "flag_rate",
+            "value": 0.001956
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "flagged",
+            "value": 111.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "labeled",
+            "value": 51061.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "pending_labels",
+            "value": 5684.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "precision",
+            "value": 0.5213
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "recall",
+            "value": 0.7903
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "tp",
+            "value": 49.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "fp",
+            "value": 45.0
+          },
+          {
+            "tool_call_id": "t1",
+            "metric": "fn",
+            "value": 13.0
+          }
+        ],
+        "caveats": [
+          "Used the active model version (v1-5b24b33a) and the full available data range as the default since the question was ambiguous.",
+          "There are 5,684 pending labels, meaning precision and recall are calculated based on the 51,061 currently labeled decisions."
+        ]
+      },
+      "error": null
+    }
+  ]
+}
